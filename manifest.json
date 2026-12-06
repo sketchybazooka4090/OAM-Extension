@@ -1,0 +1,37 @@
+{
+  "manifest_version": 3,
+  "name": "Oppenantimodernism",
+  "version": "0.1.1",
+  "description": "Reject Modernism, Embrace 2020. Restore the classic Roblox website.",
+  "permissions": [
+    "storage"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.roblox.com/*"
+      ],
+      "css": [
+        "classic.css"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "icons": {
+    "16": "icons/16.png",
+    "48": "icons/48.png",
+    "128": "icons/128.png"
+  },
+  "action": {
+    "default_icon": {
+      "16": "icons/16.png",
+      "48": "icons/48.png",
+      "128": "icons/128.png"
+    },
+    "default_title": "Oppenantimodernism",
+    "default_popup": "popup/popup.html"
+  }
+}

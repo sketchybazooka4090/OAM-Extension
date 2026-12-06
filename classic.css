@@ -1,0 +1,624 @@
+/* Oppenantimodernism — MasterKobloxxer | MIT */
+
+
+
+
+    :root {
+
+        --classic-icon-size: 28px;
+
+        /* SETTINGS - DEFAULT OUTLINE */
+
+        --settings-normal: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'%3E%3Cpath d='M54 8H74V20L85 25L94 16L112 34L103 43L108 54H120V74H108L103 85L112 94L94 112L85 103L74 108V120H54V108L43 103L34 112L16 94L25 85L20 74H8V54H20L25 43L16 34L34 16L43 25L54 20Z' fill='none' stroke='%2337393b' stroke-width='9' stroke-linejoin='round'/%3E%3Ccircle cx='64' cy='64' r='26' fill='none' stroke='%2337393b' stroke-width='9'/%3E%3C/svg%3E");
+
+        /* SETTINGS - HOVER SOLID */
+
+        --settings-hover: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'%3E%3Cpath d='M54 8H74V20L85 25L94 16L112 34L103 43L108 54H120V74H108L103 85L112 94L94 112L85 103L74 108V120H54V108L43 103L34 112L16 94L25 85L20 74H8V54H20L25 43L16 34L34 16L43 25L54 20Z M64 34A30 30 0 1 0 64 94A30 30 0 1 0 64 34Z' fill='%2337393b' fill-rule='evenodd' stroke='%2337393b' stroke-width='2' stroke-linejoin='round'/%3E%3C/svg%3E");
+
+        /* ROBUX - DEFAULT DARK */
+
+        --robux-normal: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'%3E%3Cpath d='M54 8Q64 2 74 8L110 29Q120 35 120 47V81Q120 93 110 99L74 120Q64 126 54 120L18 99Q8 93 8 81V47Q8 35 18 29Z' fill='none' stroke='%2337393b' stroke-width='9'/%3E%3Cpath d='M57 23Q64 19 71 23L96 38Q103 42 103 50V78Q103 86 96 90L71 105Q64 109 57 105L32 90Q25 86 25 78V50Q25 42 32 38Z M49 49H79V79H49Z' fill='%2337393b' fill-rule='evenodd'/%3E%3C/svg%3E");
+
+        /* ROBUX - HOVER GRAY */
+
+        --robux-hover: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'%3E%3Cpath d='M54 8Q64 2 74 8L110 29Q120 35 120 47V81Q120 93 110 99L74 120Q64 126 54 120L18 99Q8 93 8 81V47Q8 35 18 29Z' fill='none' stroke='%23717375' stroke-width='9'/%3E%3Cpath d='M57 23Q64 19 71 23L96 38Q103 42 103 50V78Q103 86 96 90L71 105Q64 109 57 105L32 90Q25 86 25 78V50Q25 42 32 38Z M49 49H79V79H49Z' fill='%23717375' fill-rule='evenodd'/%3E%3C/svg%3E");
+
+        /* NOTIFICATIONS - DEFAULT OUTLINE */
+
+        --notifications-normal: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'%3E%3Crect x='9' y='9' width='110' height='110' rx='27' fill='none' stroke='%2337393b' stroke-width='10'/%3E%3Cpath d='M28 34H100M28 54H100M28 74H100M28 94H100' stroke='%2337393b' stroke-width='10' stroke-linecap='round'/%3E%3C/svg%3E");
+
+        /* NOTIFICATIONS - HOVER SOLID */
+
+        --notifications-hover: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'%3E%3Cdefs%3E%3Cmask id='m'%3E%3Crect width='128' height='128' fill='white'/%3E%3Cpath d='M28 34H100M28 54H100M28 74H100M28 94H100' stroke='black' stroke-width='10' stroke-linecap='round'/%3E%3C/mask%3E%3C/defs%3E%3Crect x='4' y='4' width='120' height='120' rx='30' fill='%2337393b' mask='url(%23m)'/%3E%3C/svg%3E");
+
+    }
+
+
+ 
+    html body span#nav-settings.icon,
+    html body span#nav-robux.icon,
+    html body span#common-notification-bell.icon {
+
+        display: inline-block !important;
+
+        width: var(--classic-icon-size) !important;
+        height: var(--classic-icon-size) !important;
+
+        min-width: var(--classic-icon-size) !important;
+        min-height: var(--classic-icon-size) !important;
+
+        max-width: var(--classic-icon-size) !important;
+        max-height: var(--classic-icon-size) !important;
+
+        flex: 0 0 var(--classic-icon-size) !important;
+
+        padding: 0 !important;
+        margin: 0 !important;
+
+        vertical-align: middle !important;
+
+        background: transparent !important;
+
+        mask: none !important;
+        mask-image: none !important;
+
+        -webkit-mask: none !important;
+        -webkit-mask-image: none !important;
+
+        color: transparent !important;
+        fill: transparent !important;
+
+        border: none !important;
+        box-shadow: none !important;
+
+        opacity: 1 !important;
+        filter: none !important;
+
+        transition: none !important;
+
+    }
+
+
+  
+
+    html body span#nav-settings.icon::before,
+    html body span#nav-settings.icon::after,
+
+    html body span#nav-robux.icon::before,
+    html body span#nav-robux.icon::after,
+
+    html body span#common-notification-bell.icon::before,
+    html body span#common-notification-bell.icon::after {
+
+        content: none !important;
+        display: none !important;
+
+        background: none !important;
+
+        mask: none !important;
+        -webkit-mask: none !important;
+
+    }
+
+
+
+
+    html body span#nav-settings.icon {
+
+        background:
+            var(--settings-normal)
+            center / contain
+            no-repeat transparent !important;
+
+    }
+
+
+
+
+    html body span#nav-settings.icon:hover,
+
+    html body #settings-icon:hover
+        span#nav-settings.icon,
+
+    html body button.btn-navigation-nav-settings-md:hover
+        span#nav-settings.icon,
+
+    html body button[aria-label="Settings"]:hover
+        span#nav-settings.icon {
+
+        background:
+            var(--settings-hover)
+            center / contain
+            no-repeat transparent !important;
+
+    }
+
+
+ 
+
+    html body button[aria-label="Settings"][aria-expanded="true"]
+        span#nav-settings.icon,
+
+    html body button.btn-navigation-nav-settings-md[data-state="open"]
+        span#nav-settings.icon {
+
+        background:
+            var(--settings-hover)
+            center / contain
+            no-repeat transparent !important;
+
+    }
+
+
+
+
+    html body span#nav-robux.icon {
+
+        background:
+            var(--robux-normal)
+            center / contain
+            no-repeat transparent !important;
+
+        mask-image: none !important;
+        -webkit-mask-image: none !important;
+
+        opacity: 1 !important;
+        filter: none !important;
+
+    }
+
+
+   
+
+    html body span#nav-robux.icon:hover,
+
+    html body button:hover
+        span#nav-robux.icon,
+
+    html body a:hover
+        span#nav-robux.icon,
+
+    html body [role="button"]:hover
+        span#nav-robux.icon {
+
+        background:
+            var(--robux-hover)
+            center / contain
+            no-repeat transparent !important;
+
+    }
+
+
+  
+
+    html body button[aria-expanded="true"]
+        span#nav-robux.icon,
+
+    html body button[data-state="open"]
+        span#nav-robux.icon {
+
+        background:
+            var(--robux-hover)
+            center / contain
+            no-repeat transparent !important;
+
+    }
+
+
+
+
+    html body span#common-notification-bell.icon {
+
+        background:
+            var(--notifications-normal)
+            center / contain
+            no-repeat transparent !important;
+
+    }
+
+
+   
+
+    html body span#common-notification-bell.icon:hover,
+
+    html body button:hover
+        span#common-notification-bell.icon,
+
+    html body a:hover
+        span#common-notification-bell.icon,
+
+    html body [role="button"]:hover
+        span#common-notification-bell.icon {
+
+        background:
+            var(--notifications-hover)
+            center / contain
+            no-repeat transparent !important;
+
+    }
+
+
+
+
+    html body button[aria-expanded="true"]
+        span#common-notification-bell.icon,
+
+    html body button[data-state="open"]
+        span#common-notification-bell.icon {
+
+        background:
+            var(--notifications-hover)
+            center / contain
+            no-repeat transparent !important;
+
+    }
+
+
+html body section[aria-label="Chat"],
+html body section[aria-label="Chat"] .react-chat-top-radius,
+html body .react-chat-top-radius {
+    border-radius: 0px !important;
+
+    border-top-left-radius: 0px !important;
+    border-top-right-radius: 0px !important;
+    border-bottom-left-radius: 0px !important;
+    border-bottom-right-radius: 0px !important;
+}
+
+
+html body button:has(#common-notification-bell) {
+    --color-state-hover: rgba(2, 183, 87, 0.15) !important;
+    --color-state-press: rgba(2, 183, 87, 0.25) !important;
+}
+
+html body button:has(#common-notification-bell)
+[data-testid="foundation-web-state-layer"] {
+    border-radius: 0 !important;
+}
+
+html body button:has(#common-notification-bell):hover
+[data-testid="foundation-web-state-layer"] {
+    background-color: rgba(2, 183, 87, 0.15) !important;
+}
+
+html body button:has(#common-notification-bell):active
+[data-testid="foundation-web-state-layer"] {
+    background-color: rgba(2, 183, 87, 0.25) !important;
+}
+
+
+html body .foundation-web-menu.nav-foundation-menu {
+    border-radius: 0px !important;
+}
+
+
+
+html body .nav-foundation-menu .foundation-web-menu-item {
+    border-radius: 0px !important;
+}
+
+
+
+html body .nav-foundation-menu
+[data-testid="foundation-web-state-layer"] {
+    border-radius: 0px !important;
+}
+
+
+
+html body .nav-foundation-menu [role="group"] {
+    border-radius: 0px !important;
+}
+
+
+
+
+html body button[role="checkbox"][data-slot="checkbox"] {
+    border-radius: 0px !important;
+}
+
+
+
+html body button[role="checkbox"][data-slot="checkbox"]
+[data-testid="foundation-web-state-layer"] {
+    border-radius: 0px !important;
+}
+
+
+
+
+html body img[src^="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI1NiIgaGVpZ2h0PSI1Ni"] {
+
+    content: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath fill='%23000000' fill-rule='evenodd' d='M20 0L100 20L80 100L0 80Z M44.6 40.9L59.1 44.6L55.4 59.1L40.9 55.4Z'/%3E%3C/svg%3E") !important;
+
+    object-fit: contain !important;
+}
+
+
+html body.dark-theme img[src^="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI1NiIgaGVpZ2h0PSI1Ni"],
+
+html .dark img[src^="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI1NiIgaGVpZ2h0PSI1Ni"] {
+
+    content: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath fill='%23FFFFFF' fill-rule='evenodd' d='M20 0L100 20L80 100L0 80Z M44.6 40.9L59.1 44.6L55.4 59.1L40.9 55.4Z'/%3E%3C/svg%3E") !important;
+
+    object-fit: contain !important;
+}
+
+
+
+
+
+html body .private-message-action-buttons {
+
+    --classic-button-bg: #f2f4f5;
+    --classic-button-text: #000000;
+    --classic-button-border: #757575;
+    --classic-button-hover: #e3e5e7;
+    --classic-button-pressed: #d5d7d9;
+
+}
+
+
+
+
+html.dark .private-message-action-buttons,
+html .dark .private-message-action-buttons,
+html.dark-theme .private-message-action-buttons,
+html .dark-theme .private-message-action-buttons,
+html [data-theme="dark"] .private-message-action-buttons {
+
+    --classic-button-bg: #232527;
+    --classic-button-text: #ffffff;
+    --classic-button-border: #ffffff;
+    --classic-button-hover: #393b3d;
+    --classic-button-pressed: #191b1d;
+
+}
+
+
+
+
+html body .private-message-action-buttons
+button.foundation-web-button {
+
+    background-color: var(--classic-button-bg) !important;
+
+    color: var(--classic-button-text) !important;
+
+    border: 1px solid var(--classic-button-border) !important;
+
+    border-radius: 8px !important;
+
+    box-sizing: border-box !important;
+
+    box-shadow: none !important;
+
+    font-weight: 500 !important;
+
+}
+
+
+
+
+html body .private-message-action-buttons
+button.foundation-web-button span,
+
+html body .private-message-action-buttons
+button.foundation-web-button .icon {
+
+    color: var(--classic-button-text) !important;
+
+}
+
+
+
+
+html body .private-message-action-buttons
+button.foundation-web-button:hover {
+
+    background-color: var(--classic-button-hover) !important;
+
+    color: var(--classic-button-text) !important;
+
+    border-color: var(--classic-button-border) !important;
+
+}
+
+
+
+
+html body .private-message-action-buttons
+button.foundation-web-button:active {
+
+    background-color: var(--classic-button-pressed) !important;
+
+}
+
+
+
+
+html body .private-message-action-buttons
+[data-testid="foundation-web-state-layer"] {
+
+    background-color: transparent !important;
+
+    border-radius: inherit !important;
+}
+
+.notification-stream-header {
+    background-color: #dee1e3 !important;
+}
+/* Restore classic green notification buttons */
+button.sendr-notification-button--growth {
+    background-color: #00b06f !important;
+    color: #ffffff !important;
+    border: 1px solid #00b06f !important;
+}
+
+/* Ensure white button text */
+button.sendr-notification-button--growth span {
+    color: #ffffff !important;
+}
+
+/* Classic hover effect */
+button.sendr-notification-button--growth:hover {
+    background-color: #009e64 !important;
+    border-color: #009e64 !important;
+}
+/* Restore classic 2020 chat header color */
+section[aria-label="Chat"] > div[role="button"] {
+    background-color: #dee1e3 !important;
+}
+/* Restore classic 2020 conversation headers */
+.react-chat-dialog-header.react-chat-pane-header {
+    background-color: #dee1e3 !important;
+}
+/* Restore ORIGINAL 2020 group chat icon */
+button[aria-label="Add at least 2 people to create chat group"]
+.icon-regular-pencil-square {
+    display: inline-block !important;
+    width: 36px !important;
+    height: 32px !important;
+    font-size: 0 !important;
+    mask: none !important;
+    -webkit-mask: none !important;
+    background: url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACQAAAAgCAYAAAB6kdqOAAADH0lEQVR42r2YMWgUURCGv5MYLIQQkViF7Em0iMRCRZCQGANqI6S3yaayiUZstMsdNtpIgkTEJqfphZQqeF4MBIPRIpDGwF06CzGl2Lg2/8Lk+d7t3iVx4Nh9b+fN/jNv5p93W7g0NMwe5DpwDTil8TfgLfCmXYMdba47DzwBRjzP7gHLuq63avhQG2DGgJUAmFRGpDN20ICOAhXgiMYNYAo4q9+U5pBORWsODNB9oFf3q8A5YB7Y0G9ec6vS6dWafQG0ACRAHYg0d9M8vwvseNbt6BnOmkj2EtmO8gKKgPdAbMZ9QA9wUnNfgbUmzqxJB63pkY1UYqDqA+UDFANXzLgM1IAuM/c9R/StTpdsVBzH4yxAETBjxqNASfc/zHxfDkBWJ107KZupzLhRapZDDXllc2ND9wMixWaEOaD7DSfXaqYSM3PIevXBo//K3D8HBj06g8CzwBqf7V3RLnhaR6JrNUBsn8XUAH+AWeCjxsOqsNTRdeCCx4at3EIWIKtcViLaEA8AS0B/Rg5tAePApqdoFkxaFPNUWcMkXR34BTzS3CYwBCw2AbMonRTMtGwkBgy+KisEuv0scMu0iDSpjzl6/cBVE60t4J2uVn4C3c7cY+BBVrdPuWHaA/J1YFu2clDAsrbPbUMnlBaNUIQST+m/NFwUiUci0+2LGjc8VWTJMHV2wuGeXXlkAZUcUiwbIL7necXnVOzYKqYOWUCJw9A1p9HGGS8l1DAlFTG1r3WU3ByKnYU1T+XZyFWB7QDjRsYp24pGPU6UQkkdOdQeAlPxGQlEq2KYONY7Ip3Bx4EX4jMvoIkmLaMZ2DxSVjRTsE+BTtldyhOhUeeYkNXf8iS1jWqnrodDzfWy56RYd3LB3Y4Dkw5tw6RzNkkroLQP77hhTppWuoE7ZvwFWLFln4IYES/EApsE+CSPXAQ+taB/vJDjn2vdw6xlJ8/+K6AodCAXuLqpoj7Tu0qBLZszx9qHzbYsC1TcYusoBoogMd8BTrf7RzEt3aIKIGu7qu1WZGGPXz8iZ6u2cwD5LS7aBM7s19cPl5daicZt0zr+kb8YDsHirN5iPgAAAABJRU5ErkJggg==") center / contain no-repeat !important;
+}
+
+button[aria-label="Add at least 2 people to create chat group"]
+.icon-regular-pencil-square::before {
+    content: none !important;
+    display: none !important;
+}
+/* Reduce classic group icon size */
+button[aria-label="Add at least 2 people to create chat group"]
+.icon-regular-pencil-square {
+    width: 24px !important;
+    height: 24px !important;
+    background-size: contain !important;
+}
+/* Classic chat settings gear - normal state */
+.react-chat-dialog-header .icon-regular-gear {
+    display: inline-block !important;
+    width: 24px !important;
+    height: 24px !important;
+    font-size: 0 !important;
+    mask: none !important;
+    -webkit-mask: none !important;
+    background: url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACwAAAAsCAYAAAAehFoBAAAEL0lEQVR42sWZPW9URxSGnyWWaTclRZK7hWlxi4hhzYcpsBRQfgC7kZ0iFW4cCoh3RQpDlShSGpB2kx8QQGILIsgucn4AtLEirtK4XaRUSJFpziiTozMf93rZjLSS5975eO87Z97z4cbpMyvMoBVAOzFmOIuNFphNe50xZgdoHXWjYzMA25nhKcwFcFXTmQvgHnAoR5/atCtH3wJWMz7gtfx6s7LhgXfsBTD2gHTENv1Wys9idAc4B/QN29/xyKkNeGDYqAMdYroM/O3mdsSWi8DFjIL+4KOPP6kC1rVmxBwmXn8KNIzL1oyQ1JY5kyqALbBD2ahpMPq9Ada1CfAT8EZYteY/ApZzQFuAe8ANA2wXeAxclU0d0Guy8DTC2lTGPAZeCTi3RlfW0Sdhgm4Ynu4wAFbbYjkDiSsTJ1tqZ2NdurGSo7axuAV2CVgT9k7IswNh9CmwH7mc/oWsLGtfKBVwqhByq58CN4Erib1GwC7we+D92Pigbo7jKIXhUn29JUN3gL0MsMiYPZljmUeRUJykpysCzsC1+8CtiBaHbPyWzNXjx0dxzdp79Q1mN9Sz58DnwHHPNR+XZ8/V2A2D6Z9V/xsLmFMJHUntKIYbymb31DpfA/cS5GwDd9WzFc+mC+WqS0XU0Ad8mAi8feN/omw2B2wI9AhYz/SuJdBqnD6z0pGBodby7HEJ+EOZwcWK+vsMuOD1T3qSVySSgW4qvByqy3NZvf+xhsPQc9YiZpClw13vluubfkr1n9QArOcsG6HB0LtD4xTgSUSSTig23tYA/FbmFsaaWhaL/ztFei9Zc9tjWHuaA+VYFmuwvKiYO4h4viIH8CAiaS/V2HXgl4qA11X/ler/FssFjyXCxI5yKL+q91/VOFU956nqr6Zccyquve79vS9i79oFcQa5bVtp8EiFnTF/UAKTBS9Ibgcm6nxsV3k657nquOZd4/5oif2Pa3Yp0lTs0/3OefFvU6Uqf4ntn/UWuyRxwd/An8A/3gX7DPgB+FKB+VZyPd/8Ogpg38MUTJFCgUjLCC83Eql+qBTwANg06nNFICSorMOWxGwKS7njfWY3M+Lv7HjYCkBCAfltMYVRxkePZOztwJ7jnGKNZRJaB8tIzUEnoZcl3vCT0Jcih/sZpzg2mE5mzatGbDHJSNH3M0DF1ihln07ATIIm0TecR8+oNmZXHBWAnlqjiATv/ZzKzyRShXnolZqa8rwDfJi4LIVUkx7KHH+NqxJiWqWxrdzaWgh0qDDogFv1sJ4HNDR/OaPalKxeTgKVR8dkMxDpvVBMjyNa3czIISvpcM+wI6caLXkXi0Xaxtw+/1bnyypgUwxbTPsS5yqSb8QOXXsh79xR+++2gO/k/VSqmae8j9+qE8CHmM5VhEEF1SiB81VkZhYpUskc27wBD99HTlcHcIs5/ev2HcDdFdiDj/wfAAAAAElFTkSuQmCC") center / contain no-repeat !important;
+}
+
+/* Classic filled gear when hovered */
+.react-chat-dialog-header button[aria-label="Chat Details"]:hover .icon-regular-gear {
+    background-image: url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACwAAAAsCAYAAAAehFoBAAACg0lEQVR42s1Z0XHiQAx9dlxAGkgwZWRuLuA0ckAH10Bsl5AGziYVpALs0MFVgOkgqYD7kTM7PnZXMlqH/YFhQfuslZ6eRPTw4ycUVwpgOfisA9BqHZAogl0BqCx7mRboWBHwwrG31DpEE7Brza4NcOoBNdPyMgdwAeBAr0OQBYAT7WcOGxmAhr5X0W+HZ+wcOfC1Ig9L7AZASgA1JVh+gaM6AFsCWpE9c28+BvDO47WQywraFhLVN4Ltw62SAJ7h+9dSAvj1CgCvJZWupmvJRyZT/35Bt5WNANuOYYmTMONdMcllFidLuHi4YhhvyHjBAFHQd8uxCQcAN3f3M9uPao/h0hZnjvVBVx15Kt8tgL/0oCwP5wzPFhckVEE2XF7+JQkJX93fKLCAzwab1pZnav1QF3RK1WwtbAa+aK3PYo6qUuseGLaejdDYAmgTAntgHtAE0AyNg6ezQUeTxUKdegxQ0fYSjSEV8O8BAItCbKoWyVcoggFOAwBeSAFLruRxKhlpC5/EEBu5oYVtWTufOCT6IcyRXrvkDIm7aK7n61oJ7Mqz/1+Rih3cCIfOSJU861OEbPGz9xz0RwGwz0YtYYmacVWXqjVfF1JKAHcMoZ3TKCAVhsGOIV9rm8CKpVdimegUzAQ7gNffWVVc4vEg12u5oapaKuGpwd3ZiJApJE3oitnThW7za60WaYqVS2K4vQLArQRwGUCsswqD0SispbS2OQN6zZwtcFZpsdUAeJLOJfoZwjuAT8r435QE/Wxha+zdCjz6Qg/+Zlx9RHZefLOOSOlvr75cZ44r3mh027FiLB49vaDGaEC1RTpOQR1xaBoyZgoqK1EGPD/T8rRa4QAA/wAGSpGoWet+dQAAAABJRU5ErkJggg==") !important;
+}
+
+/* Remove modern icon glyph */
+.react-chat-dialog-header .icon-regular-gear::before {
+    content: none !important;
+    display: none !important;
+}
+
+/* Remove modern hover background */
+.react-chat-dialog-header button[aria-label="Chat Details"]
+[data-testid="foundation-web-state-layer"] {
+    background: transparent !important;
+}
+/* Restore classic outgoing chat bubble */
+.react-chat-message-bubble-outgoing {
+    background-color: #bdbebe !important;
+    color: #393b3d !important;
+    position: relative !important;
+    overflow: visible !important;
+}
+
+/* Restore classic incoming chat bubble */
+.react-chat-message-bubble-incoming {
+    background-color: #c7cbce !important;
+    color: #393b3d !important;
+}
+
+/* Restore classic message text color */
+.react-chat-message-bubble-outgoing span,
+.react-chat-message-bubble-incoming span {
+    color: #393b3d !important;
+}
+
+/* Classic outgoing bubble triangle */
+.react-chat-message-bubble-outgoing::after {
+    content: "" !important;
+    position: absolute !important;
+    top: 0 !important;
+    right: -6px !important;
+    width: 16px !important;
+    height: 12px !important;
+    background-color: #bdbebe !important;
+    clip-path: polygon(0 0, 100% 0, 0 100%);
+    pointer-events: none !important;
+}
+/* Restore classic 2022 chat message input */
+.react-chat-message-input-textarea {
+    background-color: #ffffff !important;
+    border: 1px solid #bdbebe !important;
+    border-radius: 8px !important;
+    color: #393b3d !important;
+    padding: 8px 10px !important;
+    box-shadow: none !important;
+}
+
+/* Restore classic placeholder color */
+.react-chat-message-input-textarea::placeholder {
+    color: #a3a3a3 !important;
+    opacity: 1 !important;
+}
+
+/* Classic input focus */
+.react-chat-message-input-textarea:focus {
+    border-color: #919191 !important;
+    outline: none !important;
+    box-shadow: none !important;
+}
+/* Restore classic chat search magnifying glass */
+[data-testid="text-input-container"]:has(input[placeholder="Search for friends"])
+[data-testid="text-input-leading-icon"] {
+    display: inline-block !important;
+    width: 20px !important;
+    height: 20px !important;
+    font-size: 0 !important;
+    mask: none !important;
+    -webkit-mask: none !important;
+    background: url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABoAAAAaCAYAAACpSkzOAAAB/ElEQVR4nLXWP2gUURDH8U8OmwimCKiFlSKoOQVJpQGVCMYE/7UqdhrQImKT8iwUC7ETTLCJlaZSLCISRJtAjhQmhVhYhKtsUlhIqqss3pxZ4u4mm5gfPGb2vTd8b+7tzNuuRqOhRHsxiD70oo0WmlgsC1yvXQXz/RjH9ZLY73iByc2AajlzDXxdB1nCLOawEnN1TOAzDlYFTeBR+Mu4iz1ShsM4i/1hp2Pf+fgBJzYLauBe+FM4jJdYzYmbw80YcCADLgX1ZzKZwu2yoIymcTn8Op5vBBoPu1wB0tEHPAx/TMF51aRXuHPwzypCOnqMX+HfKgINZp5fbxEEb8NeKAL1hb8k/+A3q2bYehGoN/yVvA0V1InvzVusSW0Fdm8T1B22nbdYk3oXHNkm6FjYVt5izdp/uw9ntgEaDjtfBFqUGiRrnaGqhjAQ/rsiEKkLw40YVfU07AJmykCT+BL+G1yqAHmPk+EXXm7ZpnoHP8OfKQsKDUm1dy2eZ5XUYfbia2FEapR1qck+kCq+KdVJN47GvoFM7Cwu4nSs/fNCrL9hv+G41IXHpOIbjZGnBSnz1YD04GMeLO+Ghfs4JHXlOWsNs40feIUrOIVPkfEIfmdg2Yx1bfBxUlUDAekJ6N/MijLaquYVZPa/QUWwczsByoON7hSoA7sqXaZP/gBEu2gsxskZOQAAAABJRU5ErkJggg==") center / contain no-repeat !important;
+}
+
+/* Remove the modern magnifying glass glyph */
+[data-testid="text-input-container"]:has(input[placeholder="Search for friends"])
+[data-testid="text-input-leading-icon"]::before {
+    content: none !important;
+    display: none !important;
+}
+/* Smaller classic chat search icon */
+[data-testid="text-input-container"]:has(input[placeholder="Search for friends"])
+[data-testid="text-input-leading-icon"] {
+    width: 16px !important;
+    height: 16px !important;
+    background-size: contain !important;
+}
+/* Remove modern avatars from conversation headers */
+.react-chat-dialog-header .react-chat-dialog-avatar-wrap {
+    display: none !important;
+}
+/* Messages - Remove Modern Rounded Corners */
+
+.overflow-hidden.radius-medium.stroke-standard.stroke-muted:has(> .private-message-row),
+.private-message-row,
+.private-message-row .foundation-web-checkbox,
+.private-message-row [data-slot="checkbox"],
+.private-message-row [data-testid="foundation-web-state-layer"] {
+    border-radius: 0px !important;
+}
+/* Messages - Remove Empty Message Borders */
+
+div.bg-surface-100.stroke-standard.stroke-muted.radius-medium.padding-large.text-body-medium.content-muted.text-center {
+    border: none !important;
+    border-radius: 0px !important;
+}
